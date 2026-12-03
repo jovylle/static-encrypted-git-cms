@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-02T15:33:41.165Z",
+  "updated_at": "2026-12-03T20:07:52.325Z",
   "window_days": 30,
-  "window_start": "2026-11-02",
-  "window_end": "2026-12-02",
+  "window_start": "2026-11-03",
+  "window_end": "2026-12-03",
   "source": "cloudflare_zone_analytics",
   "discovery": "recent_adaptive_extrapolated_30d",
   "defaults": {
@@ -52,20 +52,20 @@
       "zone": "jovylle.com",
       "unique_visitors_30d": 0,
       "daily_avg": 0,
-      "visits_30d": 35147,
-      "visits_daily_avg": 1172,
-      "pageviews_30d": 35147,
+      "visits_30d": 47550,
+      "visits_daily_avg": 1585,
+      "pageviews_30d": 47550,
       "requests_30d": 0,
-      "recent_visits": 8201,
+      "recent_visits": 11095,
       "match": {
         "repos": [
           "jovylle/jovylle.com"
         ]
       },
       "peak": {
-        "visits_30d": 35147,
-        "visits_daily_avg": 1172,
-        "recorded_at": "2026-12-02T15:33:41.165Z",
+        "visits_30d": 47550,
+        "visits_daily_avg": 1585,
+        "recorded_at": "2026-12-03T20:07:52.325Z",
         "window_days": 30,
         "source": "cloudflare_sync"
       }
@@ -82,18 +82,18 @@
       "hostname_breakdown": [
         {
           "hostname": "d1g.uk",
-          "visits_30d": 30759,
+          "visits_30d": 30656,
           "unique_visitors_30d": 0
         }
       ],
       "zones": [
         "d1g.uk"
       ],
-      "visits_30d": 30759,
-      "visits_daily_avg": 1025,
+      "visits_30d": 30656,
+      "visits_daily_avg": 1022,
       "unique_visitors_30d": 0,
       "daily_avg": 0,
-      "pageviews_30d": 30759,
+      "pageviews_30d": 30656,
       "requests_30d": 0,
       "match": {
         "slugs": [
@@ -126,11 +126,11 @@
       "zone": "uft1.com",
       "unique_visitors_30d": 0,
       "daily_avg": 0,
-      "visits_30d": 9193,
-      "visits_daily_avg": 306,
-      "pageviews_30d": 9193,
+      "visits_30d": 10920,
+      "visits_daily_avg": 364,
+      "pageviews_30d": 10920,
       "requests_30d": 0,
-      "recent_visits": 2145,
+      "recent_visits": 2548,
       "match": {
         "slugs": [
           "chat"
@@ -140,9 +140,9 @@
         ]
       },
       "peak": {
-        "visits_30d": 9643,
-        "visits_daily_avg": 321,
-        "recorded_at": "2026-11-30T01:15:54.571Z",
+        "visits_30d": 10920,
+        "visits_daily_avg": 364,
+        "recorded_at": "2026-12-03T20:07:52.325Z",
         "window_days": 30,
         "source": "cloudflare_sync"
       }
@@ -158,11 +158,11 @@
       "zone": "a-u.us",
       "unique_visitors_30d": 0,
       "daily_avg": 0,
-      "visits_30d": 7393,
+      "visits_30d": 7371,
       "visits_daily_avg": 246,
-      "pageviews_30d": 7393,
+      "pageviews_30d": 7371,
       "requests_30d": 0,
-      "recent_visits": 1725,
+      "recent_visits": 1720,
       "match": {
         "slugs": [
           "loop-gallery-space"
@@ -190,11 +190,11 @@
       "zone": "d1g.uk",
       "unique_visitors_30d": 0,
       "daily_avg": 0,
-      "visits_30d": 4470,
-      "visits_daily_avg": 149,
-      "pageviews_30d": 4470,
+      "visits_30d": 4427,
+      "visits_daily_avg": 148,
+      "pageviews_30d": 4427,
       "requests_30d": 0,
-      "recent_visits": 1043,
+      "recent_visits": 1033,
       "match": {
         "slugs": [
           "sfl-digging-hub"
@@ -222,11 +222,11 @@
       "zone": "jovylle.com",
       "unique_visitors_30d": 0,
       "daily_avg": 0,
-      "visits_30d": 339,
-      "visits_daily_avg": 11,
-      "pageviews_30d": 339,
+      "visits_30d": 394,
+      "visits_daily_avg": 13,
+      "pageviews_30d": 394,
       "requests_30d": 0,
-      "recent_visits": 79,
+      "recent_visits": 92,
       "match": {
         "slugs": [
           "sunflower-land-helper"
@@ -236,9 +236,9 @@
         ]
       },
       "peak": {
-        "visits_30d": 347,
-        "visits_daily_avg": 12,
-        "recorded_at": "2026-12-01T08:54:57.881Z",
+        "visits_30d": 394,
+        "visits_daily_avg": 13,
+        "recorded_at": "2026-12-03T20:07:52.325Z",
         "window_days": 30,
         "source": "cloudflare_sync"
       }
