@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-20T22:16:38.704Z",
+  "updated_at": "2026-12-22T01:18:50.221Z",
   "window_days": 30,
-  "window_start": "2026-11-20",
-  "window_end": "2026-12-20",
+  "window_start": "2026-11-22",
+  "window_end": "2026-12-22",
   "source": "cloudflare_zone_analytics",
   "discovery": "recent_adaptive_extrapolated_30d",
   "defaults": {
@@ -52,11 +52,11 @@
       "zone": "jovylle.com",
       "unique_visitors_30d": 0,
       "daily_avg": 0,
-      "visits_30d": 29494,
-      "visits_daily_avg": 983,
-      "pageviews_30d": 29494,
+      "visits_30d": 27973,
+      "visits_daily_avg": 932,
+      "pageviews_30d": 27973,
       "requests_30d": 0,
-      "recent_visits": 6882,
+      "recent_visits": 6527,
       "match": {
         "repos": [
           "jovylle/jovylle.com"
@@ -82,18 +82,18 @@
       "hostname_breakdown": [
         {
           "hostname": "d1g.uk",
-          "visits_30d": 19290,
+          "visits_30d": 19260,
           "unique_visitors_30d": 0
         }
       ],
       "zones": [
         "d1g.uk"
       ],
-      "visits_30d": 19290,
-      "visits_daily_avg": 643,
+      "visits_30d": 19260,
+      "visits_daily_avg": 642,
       "unique_visitors_30d": 0,
       "daily_avg": 0,
-      "pageviews_30d": 19290,
+      "pageviews_30d": 19260,
       "requests_30d": 0,
       "match": {
         "slugs": [
@@ -116,6 +116,38 @@
       }
     },
     {
+      "id": "hub-d1g-uk",
+      "label": "hub.d1g.uk — Community digging hub",
+      "url": "https://hub.d1g.uk",
+      "grouped": false,
+      "hostnames": [
+        "hub.d1g.uk"
+      ],
+      "zone": "d1g.uk",
+      "unique_visitors_30d": 0,
+      "daily_avg": 0,
+      "visits_30d": 6969,
+      "visits_daily_avg": 232,
+      "pageviews_30d": 6969,
+      "requests_30d": 0,
+      "recent_visits": 1626,
+      "match": {
+        "slugs": [
+          "sfl-digging-hub"
+        ],
+        "repos": [
+          "jovylle/sfl-digging-hub"
+        ]
+      },
+      "peak": {
+        "visits_30d": 6969,
+        "visits_daily_avg": 232,
+        "recorded_at": "2026-12-22T01:18:50.221Z",
+        "window_days": 30,
+        "source": "cloudflare_sync"
+      }
+    },
+    {
       "id": "chat-uft1-com",
       "label": "chat.uft1.com — AI chat",
       "url": "https://chat.uft1.com",
@@ -126,11 +158,11 @@
       "zone": "uft1.com",
       "unique_visitors_30d": 0,
       "daily_avg": 0,
-      "visits_30d": 7487,
-      "visits_daily_avg": 250,
-      "pageviews_30d": 7487,
+      "visits_30d": 6189,
+      "visits_daily_avg": 206,
+      "pageviews_30d": 6189,
       "requests_30d": 0,
-      "recent_visits": 1747,
+      "recent_visits": 1444,
       "match": {
         "slugs": [
           "chat"
@@ -148,38 +180,6 @@
       }
     },
     {
-      "id": "hub-d1g-uk",
-      "label": "hub.d1g.uk — Community digging hub",
-      "url": "https://hub.d1g.uk",
-      "grouped": false,
-      "hostnames": [
-        "hub.d1g.uk"
-      ],
-      "zone": "d1g.uk",
-      "unique_visitors_30d": 0,
-      "daily_avg": 0,
-      "visits_30d": 6514,
-      "visits_daily_avg": 217,
-      "pageviews_30d": 6514,
-      "requests_30d": 0,
-      "recent_visits": 1520,
-      "match": {
-        "slugs": [
-          "sfl-digging-hub"
-        ],
-        "repos": [
-          "jovylle/sfl-digging-hub"
-        ]
-      },
-      "peak": {
-        "visits_30d": 6514,
-        "visits_daily_avg": 217,
-        "recorded_at": "2026-12-20T22:16:38.704Z",
-        "window_days": 30,
-        "source": "cloudflare_sync"
-      }
-    },
-    {
       "id": "loopgallery-a-u-us",
       "label": "loopgallery.a-u.us — Loop Gallery",
       "url": "https://loopgallery.a-u.us",
@@ -190,11 +190,11 @@
       "zone": "a-u.us",
       "unique_visitors_30d": 0,
       "daily_avg": 0,
-      "visits_30d": 4204,
-      "visits_daily_avg": 140,
-      "pageviews_30d": 4204,
+      "visits_30d": 2940,
+      "visits_daily_avg": 98,
+      "pageviews_30d": 2940,
       "requests_30d": 0,
-      "recent_visits": 981,
+      "recent_visits": 686,
       "match": {
         "slugs": [
           "loop-gallery-space"
@@ -204,8 +204,8 @@
         ]
       },
       "peak": {
-        "visits_30d": 6090,
-        "visits_daily_avg": 203,
+        "visits_30d": 4204,
+        "visits_daily_avg": 140,
         "recorded_at": "2026-12-19T22:00:48.357Z",
         "window_days": 30,
         "source": "cloudflare_sync"
@@ -222,11 +222,11 @@
       "zone": "jovylle.com",
       "unique_visitors_30d": 0,
       "daily_avg": 0,
-      "visits_30d": 411,
-      "visits_daily_avg": 14,
-      "pageviews_30d": 411,
+      "visits_30d": 394,
+      "visits_daily_avg": 13,
+      "pageviews_30d": 394,
       "requests_30d": 0,
-      "recent_visits": 96,
+      "recent_visits": 92,
       "match": {
         "slugs": [
           "sunflower-land-helper"
